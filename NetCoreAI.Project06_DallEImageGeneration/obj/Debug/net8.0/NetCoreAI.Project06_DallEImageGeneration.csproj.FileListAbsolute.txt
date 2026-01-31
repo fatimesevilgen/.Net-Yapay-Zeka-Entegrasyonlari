@@ -1,0 +1,17 @@
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.exe
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.deps.json
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.runtimeconfig.json
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.pdb
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.AssemblyInfo.cs
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreA.FAD0B363.Up2Date
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\refint\NetCoreAI.Project06_DallEImageGeneration.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.pdb
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\NetCoreAI.Project06_DallEImageGeneration.genruntimeconfig.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project06_DallEImageGeneration\obj\Debug\net8.0\ref\NetCoreAI.Project06_DallEImageGeneration.dll

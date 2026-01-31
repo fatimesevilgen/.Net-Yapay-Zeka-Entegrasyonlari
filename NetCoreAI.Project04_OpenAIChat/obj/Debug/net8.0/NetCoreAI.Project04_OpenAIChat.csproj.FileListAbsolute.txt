@@ -1,0 +1,14 @@
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\bin\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.exe
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\bin\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.deps.json
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\bin\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.runtimeconfig.json
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\bin\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\bin\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.pdb
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.AssemblyInfo.cs
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\refint\NetCoreAI.Project04_OpenAIChat.dll
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.pdb
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\NetCoreAI.Project04_OpenAIChat.genruntimeconfig.cache
+C:\Users\Asus\source\repos\NetCoreAI\NetCoreAI.Project04_OpenAIChat\obj\Debug\net8.0\ref\NetCoreAI.Project04_OpenAIChat.dll

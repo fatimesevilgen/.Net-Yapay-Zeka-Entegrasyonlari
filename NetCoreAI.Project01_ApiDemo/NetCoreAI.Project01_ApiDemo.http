@@ -1,0 +1,6 @@
+@NetCoreAI.Project01_ApiDemo_HostAddress = http://localhost:5166
+
+GET {{NetCoreAI.Project01_ApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
