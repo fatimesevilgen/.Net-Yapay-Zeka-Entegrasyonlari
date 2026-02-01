@@ -1,0 +1,49 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "NetCoreAI.Project10_TextToSpeech/1.0.0": {
+        "dependencies": {
+          "System.Speech": "10.0.2"
+        },
+        "runtime": {
+          "NetCoreAI.Project10_TextToSpeech.dll": {}
+        }
+      },
+      "System.Speech/10.0.2": {
+        "runtime": {
+          "lib/net8.0/System.Speech.dll": {
+            "assemblyVersion": "10.0.0.2",
+            "fileVersion": "10.0.225.61305"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Speech.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.2",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NetCoreAI.Project10_TextToSpeech/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Speech/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1L83iIN6QdoEbDQl6vT6pLVDPSoYhv38xbh2RKUYtt4RGtzfy38W4+J8vhaD/I76N5R7RWkJ5V7TgGrLingWNQ==",
+      "path": "system.speech/10.0.2",
+      "hashPath": "system.speech.10.0.2.nupkg.sha512"
+    }
+  }
+}

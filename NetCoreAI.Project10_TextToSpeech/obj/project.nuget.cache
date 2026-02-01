@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zKoQvHBTSyo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project10_TextToSpeech\\NetCoreAI.Project10_TextToSpeech.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\system.speech\\10.0.2\\system.speech.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
