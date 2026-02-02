@@ -25,11 +25,17 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NetCoreAI.Project10_TextToS
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NetCoreAI.Project11_TextToSpeechWithOpenAI", "NetCoreAI.Project11_TextToSpeechWithOpenAI\NetCoreAI.Project11_TextToSpeechWithOpenAI.csproj", "{B0D726E5-9CB2-4456-BF80-7DA8DC7D8FB0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project12_SentimentAIApp", "NetCoreAI.Project12_SentimentAIApp\NetCoreAI.Project12_SentimentAIApp.csproj", "{DC793709-BE0E-4B60-B4E3-574DC2BE662D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NetCoreAI.Project12_SentimentAIApp", "NetCoreAI.Project12_SentimentAIApp\NetCoreAI.Project12_SentimentAIApp.csproj", "{DC793709-BE0E-4B60-B4E3-574DC2BE662D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project13_SentimentWithDegreeAIApp", "NetCoreAI.Project13_SentimentWithDegreeAIApp\NetCoreAI.Project13_SentimentWithDegreeAIApp.csproj", "{2F7644EF-E055-45AC-BCBE-58A79D7FC9B6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NetCoreAI.Project13_SentimentWithDegreeAIApp", "NetCoreAI.Project13_SentimentWithDegreeAIApp\NetCoreAI.Project13_SentimentWithDegreeAIApp.csproj", "{2F7644EF-E055-45AC-BCBE-58A79D7FC9B6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project14_ArticleSummarizeAI", "NetCoreAI.Project14_ArticleSummarizeAI\NetCoreAI.Project14_ArticleSummarizeAI.csproj", "{1B82891E-99A8-458F-80D6-7CC056B8B7C6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NetCoreAI.Project14_ArticleSummarizeAI", "NetCoreAI.Project14_ArticleSummarizeAI\NetCoreAI.Project14_ArticleSummarizeAI.csproj", "{1B82891E-99A8-458F-80D6-7CC056B8B7C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project15_WebScrapingWithOpenAIApi", "NetCoreAI.Project15_WebScrapingWithOpenAIApi\NetCoreAI.Project15_WebScrapingWithOpenAIApi.csproj", "{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project16_PdfAnalyzeWithOpenAI", "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj", "{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project17_GoogleCloudVisionImageDetection", "NetCoreAI.Project17_GoogleCloudVisionImageDetection\NetCoreAI.Project17_GoogleCloudVisionImageDetection.csproj", "{D0644C00-94B2-4420-A272-25A2B122BF5B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -93,6 +99,18 @@ Global
 		{1B82891E-99A8-458F-80D6-7CC056B8B7C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1B82891E-99A8-458F-80D6-7CC056B8B7C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1B82891E-99A8-458F-80D6-7CC056B8B7C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0644C00-94B2-4420-A272-25A2B122BF5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0644C00-94B2-4420-A272-25A2B122BF5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0644C00-94B2-4420-A272-25A2B122BF5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0644C00-94B2-4420-A272-25A2B122BF5B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

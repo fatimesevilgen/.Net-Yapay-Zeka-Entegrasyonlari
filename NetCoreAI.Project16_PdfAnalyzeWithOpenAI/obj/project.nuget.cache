@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "izYRzAzeDnM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\pdfpig\\0.1.13\\pdfpig.0.1.13.nupkg.sha512"
+  ],
+  "logs": []
+}

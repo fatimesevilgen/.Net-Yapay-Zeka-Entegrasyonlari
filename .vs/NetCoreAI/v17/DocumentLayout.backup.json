@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D0644C00-94B2-4420-A272-25A2B122BF5B}|NetCoreAI.Project17_GoogleCloudVisionImageDetection\\NetCoreAI.Project17_GoogleCloudVisionImageDetection.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project17_googlecloudvisionimagedetection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0644C00-94B2-4420-A272-25A2B122BF5B}|NetCoreAI.Project17_GoogleCloudVisionImageDetection\\NetCoreAI.Project17_GoogleCloudVisionImageDetection.csproj|solutionrelative:netcoreai.project17_googlecloudvisionimagedetection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}|NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project16_pdfanalyzewithopenai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}|NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj|solutionrelative:netcoreai.project16_pdfanalyzewithopenai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}|NetCoreAI.Project15_WebScrapingWithOpenAIApi\\NetCoreAI.Project15_WebScrapingWithOpenAIApi.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project15_webscrapingwithopenaiapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF7B01A-DFE5-4FDD-80D9-EABE14F9CDF9}|NetCoreAI.Project15_WebScrapingWithOpenAIApi\\NetCoreAI.Project15_WebScrapingWithOpenAIApi.csproj|solutionrelative:netcoreai.project15_webscrapingwithopenaiapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1B82891E-99A8-458F-80D6-7CC056B8B7C6}|NetCoreAI.Project14_ArticleSummarizeAI\\NetCoreAI.Project14_ArticleSummarizeAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project14_articlesummarizeai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1B82891E-99A8-458F-80D6-7CC056B8B7C6}|NetCoreAI.Project14_ArticleSummarizeAI\\NetCoreAI.Project14_ArticleSummarizeAI.csproj|solutionrelative:netcoreai.project14_articlesummarizeai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F7644EF-E055-45AC-BCBE-58A79D7FC9B6}|NetCoreAI.Project13_SentimentWithDegreeAIApp\\NetCoreAI.Project13_SentimentWithDegreeAIApp.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project13_sentimentwithdegreeaiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F7644EF-E055-45AC-BCBE-58A79D7FC9B6}|NetCoreAI.Project13_SentimentWithDegreeAIApp\\NetCoreAI.Project13_SentimentWithDegreeAIApp.csproj|solutionrelative:netcoreai.project13_sentimentwithdegreeaiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC793709-BE0E-4B60-B4E3-574DC2BE662D}|NetCoreAI.Project12_SentimentAIApp\\NetCoreAI.Project12_SentimentAIApp.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project12_sentimentaiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC793709-BE0E-4B60-B4E3-574DC2BE662D}|NetCoreAI.Project12_SentimentAIApp\\NetCoreAI.Project12_SentimentAIApp.csproj|solutionrelative:netcoreai.project12_sentimentaiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AE9E95F-18B4-49A2-9F74-81BE0D5BB3DF}|NetCoreAI.Project09_OpenAITranslate\\NetCoreAI.Project09_OpenAITranslate.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project09_openaitranslate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3AE9E95F-18B4-49A2-9F74-81BE0D5BB3DF}|NetCoreAI.Project09_OpenAITranslate\\NetCoreAI.Project09_OpenAITranslate.csproj|solutionrelative:netcoreai.project09_openaitranslate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{397437BA-3E9A-46A9-95D1-3D1D469906D5}|NetCoreAI.Project10_TextToSpeech\\NetCoreAI.Project10_TextToSpeech.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project10_texttospeech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{397437BA-3E9A-46A9-95D1-3D1D469906D5}|NetCoreAI.Project10_TextToSpeech\\NetCoreAI.Project10_TextToSpeech.csproj|solutionrelative:netcoreai.project10_texttospeech\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B0D726E5-9CB2-4456-BF80-7DA8DC7D8FB0}|NetCoreAI.Project11_TextToSpeechWithOpenAI\\NetCoreAI.Project11_TextToSpeechWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project11_texttospeechwithopenai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B0D726E5-9CB2-4456-BF80-7DA8DC7D8FB0}|NetCoreAI.Project11_TextToSpeechWithOpenAI\\NetCoreAI.Project11_TextToSpeechWithOpenAI.csproj|solutionrelative:netcoreai.project11_texttospeechwithopenai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}|NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project16_pdfanalyzewithopenai\\netcoreai.project16_pdfanalyzewithopenai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D5A52EF-2B5C-4313-A934-1C5C7FD9C068}|NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj|solutionrelative:netcoreai.project16_pdfanalyzewithopenai\\netcoreai.project16_pdfanalyzewithopenai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,80 +46,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
               "RelativeDocumentMoniker": "NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
               "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
               "RelativeToolTip": "NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T14:57:21.568Z",
+              "WhenOpened": "2026-02-02T07:40:18.64Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project13_SentimentWithDegreeAIApp\\Program.cs",
-              "RelativeDocumentMoniker": "NetCoreAI.Project13_SentimentWithDegreeAIApp\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project13_SentimentWithDegreeAIApp\\Program.cs",
-              "RelativeToolTip": "NetCoreAI.Project13_SentimentWithDegreeAIApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAgAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
+              "RelativeToolTip": "NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T14:34:54.839Z",
+              "WhenOpened": "2026-02-02T07:39:52.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
+              "RelativeDocumentMoniker": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
+              "RelativeToolTip": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-02T07:27:51.529Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project12_SentimentAIApp\\Program.cs",
-              "RelativeDocumentMoniker": "NetCoreAI.Project12_SentimentAIApp\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project12_SentimentAIApp\\Program.cs",
-              "RelativeToolTip": "NetCoreAI.Project12_SentimentAIApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAzAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
+              "RelativeToolTip": "NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T14:12:52.023Z",
+              "WhenOpened": "2026-02-02T07:22:31.941Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project11_TextToSpeechWithOpenAI\\Program.cs",
-              "RelativeDocumentMoniker": "NetCoreAI.Project11_TextToSpeechWithOpenAI\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project11_TextToSpeechWithOpenAI\\Program.cs",
-              "RelativeToolTip": "NetCoreAI.Project11_TextToSpeechWithOpenAI\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABqAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
+              "RelativeToolTip": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T15:08:51.933Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project10_TextToSpeech\\Program.cs",
-              "RelativeDocumentMoniker": "NetCoreAI.Project10_TextToSpeech\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project10_TextToSpeech\\Program.cs",
-              "RelativeToolTip": "NetCoreAI.Project10_TextToSpeech\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T14:56:42.337Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project09_OpenAITranslate\\Program.cs",
-              "RelativeDocumentMoniker": "NetCoreAI.Project09_OpenAITranslate\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project09_OpenAITranslate\\Program.cs",
-              "RelativeToolTip": "NetCoreAI.Project09_OpenAITranslate\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAC/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T12:57:39.915Z",
+              "WhenOpened": "2026-02-02T07:22:29.831Z",
               "EditorCaption": ""
             }
           ]

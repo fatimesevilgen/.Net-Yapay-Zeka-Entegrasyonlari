@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetCoreAI.Project13_SentimentWithDegreeAIApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aaed60c873c670f6c4df1ddaf590f8ffc3329ac4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a13a47ddb1ac0ed02da2a285b52680a63d939b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetCoreAI.Project13_SentimentWithDegreeAIApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetCoreAI.Project13_SentimentWithDegreeAIApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
