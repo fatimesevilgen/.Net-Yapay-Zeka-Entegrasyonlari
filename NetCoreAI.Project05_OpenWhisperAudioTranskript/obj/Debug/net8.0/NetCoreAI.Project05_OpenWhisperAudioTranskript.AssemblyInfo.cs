@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetCoreAI.Project05_OpenWhisperAudioTranskript")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a13a47ddb1ac0ed02da2a285b52680a63d939b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67b3b14b228db55f24c9671c5525a5c21655b655")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetCoreAI.Project05_OpenWhisperAudioTranskript")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetCoreAI.Project05_OpenWhisperAudioTranskript")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

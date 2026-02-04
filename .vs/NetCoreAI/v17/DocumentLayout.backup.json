@@ -3,6 +3,30 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project20_recipesuggestionwithopenai\\views\\default\\createrecipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|solutionrelative:netcoreai.project20_recipesuggestionwithopenai\\views\\default\\createrecipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project20_recipesuggestionwithopenai\\controllers\\defaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|solutionrelative:netcoreai.project20_recipesuggestionwithopenai\\controllers\\defaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project20_recipesuggestionwithopenai\\textfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|solutionrelative:netcoreai.project20_recipesuggestionwithopenai\\textfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project20_recipesuggestionwithopenai\\models\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E93DB6C0-F05E-4702-A9FB-B71EF6960CC1}|NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI.csproj|solutionrelative:netcoreai.project20_recipesuggestionwithopenai\\models\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CF8C0A9-D8ED-4930-A7F5-B998E83DF25E}|NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\NetCoreAI.Project18_OpenAINewsSummarizeWithRss.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project18_openainewssummarizewithrss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CF8C0A9-D8ED-4930-A7F5-B998E83DF25E}|NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\NetCoreAI.Project18_OpenAINewsSummarizeWithRss.csproj|solutionrelative:netcoreai.project18_openainewssummarizewithrss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{493C7562-5068-406A-8CDB-5D6C29C5FE25}|NetCoreAI.Project19_CreateStoryWithAI\\NetCoreAI.Project19_CreateStoryWithAI.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project19_createstorywithai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{493C7562-5068-406A-8CDB-5D6C29C5FE25}|NetCoreAI.Project19_CreateStoryWithAI\\NetCoreAI.Project19_CreateStoryWithAI.csproj|solutionrelative:netcoreai.project19_createstorywithai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D0644C00-94B2-4420-A272-25A2B122BF5B}|NetCoreAI.Project17_GoogleCloudVisionImageDetection\\NetCoreAI.Project17_GoogleCloudVisionImageDetection.csproj|c:\\users\\asus\\source\\repos\\netcoreai\\netcoreai.project17_googlecloudvisionimagedetection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D0644C00-94B2-4420-A272-25A2B122BF5B}|NetCoreAI.Project17_GoogleCloudVisionImageDetection\\NetCoreAI.Project17_GoogleCloudVisionImageDetection.csproj|solutionrelative:netcoreai.project17_googlecloudvisionimagedetection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -30,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +70,85 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateRecipe.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Views\\Default\\CreateRecipe.cshtml",
+              "RelativeDocumentMoniker": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Views\\Default\\CreateRecipe.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Views\\Default\\CreateRecipe.cshtml",
+              "RelativeToolTip": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Views\\Default\\CreateRecipe.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T16:16:24.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TextFile.txt",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\TextFile.txt",
+              "RelativeDocumentMoniker": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\TextFile.txt",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\TextFile.txt",
+              "RelativeToolTip": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\TextFile.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-04T16:15:12.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DefaultController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Controllers\\DefaultController.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Controllers\\DefaultController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Controllers\\DefaultController.cs",
+              "RelativeToolTip": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Controllers\\DefaultController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:14:04.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "OpenAiService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Models\\OpenAiService.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Models\\OpenAiService.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Models\\OpenAiService.cs",
+              "RelativeToolTip": "NetCoreAI.Project20_RecipeSuggestionWithOpenAI\\Models\\OpenAiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:09:55.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project19_CreateStoryWithAI\\Program.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project19_CreateStoryWithAI\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project19_CreateStoryWithAI\\Program.cs",
+              "RelativeToolTip": "NetCoreAI.Project19_CreateStoryWithAI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:05:21.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\Program.cs",
+              "RelativeDocumentMoniker": "NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\Program.cs",
+              "RelativeToolTip": "NetCoreAI.Project18_OpenAINewsSummarizeWithRss\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:01:27.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
               "RelativeDocumentMoniker": "NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
@@ -54,12 +156,11 @@
               "RelativeToolTip": "NetCoreAI.Project14_ArticleSummarizeAI\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T07:40:18.64Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T07:40:18.64Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
               "RelativeDocumentMoniker": "NetCoreAI.Project17_GoogleCloudVisionImageDetection\\Program.cs",
@@ -72,20 +173,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI",
+              "DocumentIndex": 10,
+              "Title": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
               "RelativeDocumentMoniker": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
               "ToolTip": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
               "RelativeToolTip": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-02T07:27:51.529Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T07:27:51.529Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
               "RelativeDocumentMoniker": "NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
@@ -93,12 +193,11 @@
               "RelativeToolTip": "NetCoreAI.Project15_WebScrapingWithOpenAIApi\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T07:22:31.941Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T07:22:31.941Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\NetCoreAI\\NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
               "RelativeDocumentMoniker": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
@@ -106,8 +205,7 @@
               "RelativeToolTip": "NetCoreAI.Project16_PdfAnalyzeWithOpenAI\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T07:22:29.831Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T07:22:29.831Z"
             }
           ]
         }
